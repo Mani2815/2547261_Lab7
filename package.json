@@ -1,0 +1,40 @@
+{
+  "name": "cicd-pipeline-monitor",
+  "version": "1.0.0",
+  "description": "Full-stack CI/CD Pipeline Monitor demonstration application supporting Jenkins, GitHub Actions, and Render deployment.",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node --watch backend/server.js",
+    "dev:frontend": "vite --config frontend/vite.config.mjs",
+    "build": "vite build --config frontend/vite.config.mjs && node scripts/record-build.js",
+    "test": "jest"
+  },
+  "keywords": [
+    "cicd",
+    "devops",
+    "jenkins",
+    "github-actions",
+    "express",
+    "react",
+    "vite",
+    "render"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "jest": "^29.7.0",
+    "postcss": "^8.4.49",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "supertest": "^7.0.0",
+    "tailwindcss": "^3.4.17",
+    "vite": "^6.0.7"
+  }
+}

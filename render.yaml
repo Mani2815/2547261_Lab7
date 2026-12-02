@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: cicd-pipeline-monitor
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /health
+    autoDeploy: false
+    envVars:
+      - key: NODE_ENV
+        value: production
